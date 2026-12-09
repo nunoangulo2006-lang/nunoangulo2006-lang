@@ -35,7 +35,7 @@
 ## 📊 Estadísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=nunoangulo2006-lang&show_icons=true&theme=radical&hide_border=true&count_private=true&locale=es" alt="stats"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=nunoangulo2006-lang&theme=radical" alt="stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=nunoangulo2006-lang&theme=radical&hide_border=true&locale=es" alt="racha"/>
 </p>
 
