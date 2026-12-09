@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90">
+<style>@keyframes b{0%,100%{opacity:1}50%{opacity:.15}}.l{animation:b 1.2s ease-in-out infinite}</style>
+<defs><filter id="g" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<path d="M0 10 Q75 55 150 10 Q225 55 300 10 Q375 55 450 10 Q525 55 600 10 Q675 55 750 10 Q825 55 900 10" fill="none" stroke="#2d4a2b" stroke-width="3"/>
+<rect x="12.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="15.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="42.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="45.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="72.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="75.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="102.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="105.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="132.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="135.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+<rect x="162.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="165.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="192.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="195.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="222.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="225.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="252.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="255.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="282.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="285.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+<rect x="312.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="315.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="342.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="345.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="372.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="375.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="402.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="405.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="432.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="435.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+<rect x="462.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="465.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="492.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="495.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="522.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="525.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="552.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="555.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="582.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="585.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+<rect x="612.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="615.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="642.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="645.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="672.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="675.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="702.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="705.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="732.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="735.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+<rect x="762.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.00s" cx="765.0" cy="30.1" rx="6" ry="10" fill="#ff3b3b" filter="url(#g)"/>
+<rect x="792.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.24s" cx="795.0" cy="40.9" rx="6" ry="10" fill="#ffd23b" filter="url(#g)"/>
+<rect x="822.0" y="30.5" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.48s" cx="825.0" cy="44.5" rx="6" ry="10" fill="#3bff6e" filter="url(#g)"/>
+<rect x="852.0" y="26.9" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.72s" cx="855.0" cy="40.9" rx="6" ry="10" fill="#3bb8ff" filter="url(#g)"/>
+<rect x="882.0" y="16.1" width="6" height="6" fill="#555"/>
+<ellipse class="l" style="animation-delay:0.96s" cx="885.0" cy="30.1" rx="6" ry="10" fill="#ff3bf0" filter="url(#g)"/>
+</svg>
